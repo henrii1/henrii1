@@ -6,10 +6,7 @@
 
 <a href="https://henrii1.github.io">
     <img src="https://img.shields.io/badge/Website-henrii1.github.io-red?style=flat-square">
-</a>  
-<a href="https://henrii1.github.io/resume.pdf">
-    <img src="https://img.shields.io/badge/PDF-CV-red?style=flat-square&logo=adobe">
-</a>  
+</a>   
 <a href="https://linkedin.com/in/emerald-henry-5a78b4159">
     <img src="https://img.shields.io/badge/-Linkedin-blue?style=flat-square&logo=linkedin">
 </a>
