@@ -1,6 +1,6 @@
 <p align="center">
 <a href="https://github.com/henrii1">
-    <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=2000&pause=100&multiline=true&width=500&height=80&lines=Emerald+Henry;AI+Engineer+%7C+MLOps+Engineer+%7C+LLM+Focus;ML+Research+Experience+%7C+Data+Science+Experience" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&duration=2000&pause=100&multiline=true&width=500&height=80&lines=Emerald+Henry;AI+Engineer+%7C+GNN+Focus;ML+Research+Experience+%7C+Data+Science+Experience" alt="Typing SVG" />
 </a>
 <br/>
 
